@@ -1,5 +1,7 @@
 # Roadmap: My Anki para iPhone y sincronización de Kindle
 
+> **Cambio de decisión — 26 de septiembre de 2026:** Hector eligió una app nativa SwiftUI instalada gratuitamente desde Xcode con Personal Team, con renovación de la autorización cada siete días. El plan vigente de entrega es `plan.md`. Las referencias a TestFlight y su membresía más abajo corresponden a la propuesta anterior y no autorizan contratación ni publicación por esa vía.
+
 ## Objetivo
 
 Construir una app privada de **My Anki para iPhone** que sea la experiencia principal para estudiar highlights, junto con una sincronización de Kindle que funcione silenciosamente:
